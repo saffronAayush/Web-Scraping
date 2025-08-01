@@ -1,0 +1,8 @@
+{
+  "/page": "app/page.js",
+  "/configure/page": "app/configure/page.js",
+  "/results/page": "app/results/page.js",
+  "/api/actors/route": "app/api/actors/route.js",
+  "/api/actor-schema/route": "app/api/actor-schema/route.js",
+  "/api/execute-actor/route": "app/api/execute-actor/route.js"
+}
